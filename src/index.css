@@ -829,3 +829,53 @@
     animation: none;
   }
 }
+
+/* ===== Consultation booking popup ===== */
+@keyframes booking-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes booking-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 48px, 0);
+  }
+}
+@keyframes booking-zoom {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0) scale(0.96);
+  }
+}
+@keyframes booking-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(20, 184, 166, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(20, 184, 166, 0);
+  }
+}
+.booking-backdrop {
+  animation: booking-fade 0.3s ease both;
+}
+/* Phones: sheet slides up from the bottom. Larger screens: dialog zooms in. */
+.booking-sheet {
+  animation: booking-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@media (min-width: 640px) {
+  .booking-sheet {
+    animation-name: booking-zoom;
+  }
+}
+.booking-glow {
+  animation: booking-glow 2.4s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .booking-backdrop,
+  .booking-sheet,
+  .booking-glow {
+    animation: none;
+  }
+}

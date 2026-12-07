@@ -19,6 +19,7 @@ import {
 import SmartLink from "../components/SmartLink";
 import Reveal from "../components/Reveal";
 import SocialLinks from "../components/SocialLinks";
+import ConsultationSection from "../components/booking/ConsultationSection";
 import { unsplash } from "../lib/unsplash";
 import { contactPage, about } from "../data/siteData";
 
@@ -498,6 +499,9 @@ export default function ContactPage() {
           ))}
         </div>
       </section>
+
+      {/* ===== Paid consultation booking (opens the booking popup) ===== */}
+      <ConsultationSection />
 
       {/* ===== Form + map ===== */}
       <section id="contact-form" className="relative overflow-hidden bg-surface py-16 dark:bg-navy-900 lg:py-24">

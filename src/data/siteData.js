@@ -775,3 +775,34 @@ export const contactPage = {
     ],
   },
 };
+
+// ===== Paid consultation booking (Contact page section + booking popup) =====
+// Price, duration and free minutes shown here are fallbacks - the live values
+// come from the admin panel through the booking API.
+export const consultation = {
+  eyebrow: "Book a Consultation",
+  heading: "Sit down one-on-one with",
+  highlight: "Rajiv Madan",
+  text: "A focused 30-minute session on your corporate or personal tax, bookkeeping, payroll or CRA questions - with a CPA who has guided GTA businesses and families for over three decades.",
+  host: "Rajiv Madan",
+  hostTitle: "CPA, CGA (Canada) · CA (India)",
+  firm: "Rajiv Madan CPA Professional Corporation",
+  title: "30 minute consultation",
+  experience: "35 years",
+  tagline: "Reliable Accountant",
+  priceCents: 25000,
+  currency: "CAD",
+  durationMinutes: 30,
+  freeMinutes: 10,
+  startsAt: "10:00 AM",
+  location: "Office visit / Phone / Video call (your choice)",
+  // Meeting formats offered on the details step
+  meetingTypes: [
+    { value: "in_person", label: "At the office", hint: "2980 Drew Road, Mississauga" },
+    { value: "phone", label: "Phone call", hint: "Rajiv calls you" },
+    { value: "video", label: "Video call", hint: "Zoom or Microsoft Teams" },
+  ],
+  perks: ["First 10 minutes free", "Speak directly with Rajiv", "Office, phone or video - your choice"],
+  cards: ["visa", "mastercard", "amex"],
+  cardTypes: "Debit & Credit",
+};

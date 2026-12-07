@@ -45,3 +45,9 @@ rajiv-madan-cpa/
 ```
 
 To change any text, phone number or list item, edit `src/data/siteData.js` only.
+
+## Consultation booking + admin panel
+
+The Contact page has a **Book a Consultation** section that opens a booking popup
+(date & time → details → payment). Admin panel: `/admin`.
+The API lives in [`backend/`](backend/README.md) — run `npm run dev` there alongside the frontend.

@@ -10,4 +10,10 @@ export default defineConfig({
       "@": fileURLToPath(new URL("./src", import.meta.url)),
     },
   },
+  server: {
+    // Booking API (backend/) - run `npm run dev` inside backend/ alongside this
+    proxy: {
+      "/api": "http://localhost:5000",
+    },
+  },
 });
